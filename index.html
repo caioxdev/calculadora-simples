@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-straight/css/uicons-solid-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <title>Calculadora</title>
+</head>
+<body>
+    <div id="container-calculadora">
+
+        <header>
+            <div id="container-nome-control">
+                <div id="container-nome">
+                    <img class="img-calculadora" src="./assets/img/calculator.webp" alt="Imagem calculadora">
+                    <h1>Calculadora</h1>
+                </div>
+                <div id="container-window-control">
+                    <span class="minimizar window-control">
+                        <i class="fi fi-ss-minus"></i>
+                    </span>
+                    <span class="maximizar window-control">
+                        <i class="fi fi-rs-square"></i>
+                    </span>
+                    <span class=" fechar window-control">
+                        <i class="fi fi-rr-x"></i>
+                    </span>
+                </div>
+            </div>
+            <div id="container-menu-historico">
+                <div id="container-tipo">
+                    <span><i class="fi fi-sr-menu-burger menu-burguer"></i> Padrão</span>
+                </div>
+                <span><i class="fi fi-ss-time-past historico"></i></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="display">
+                <span id="valor-atual">0</span>
+            </div>
+            <div class="botoes">
+                <button class="btn-cinza">%</button>
+                <button class="btn-cinza">CE</button>
+                <button class="apagar btn-cinza">C</button>
+                <button class="btn-cinza">⌫</button>
+                <button class="btn-cinza">1/x</button>
+                <button class="btn-cinza">x<sup>2</sup></button>
+                <button class="btn-cinza"><sup>2</sup>&radic;x</button>
+                <button class="btn-cinza dividir">&divide;</button>
+                <button class="btn-cinza-claro">7</button>
+                <button class="btn-cinza-claro">8</button>
+                <button class="btn-cinza-claro">9</button>
+                <button class="btn-cinza">X</button>
+                <button class="btn-cinza-claro">4</button>
+                <button class="btn-cinza-claro">5</button>
+                <button class="btn-cinza-claro">6</button>
+                <button class="btn-cinza menos">-</button>
+                <button class="btn-cinza-claro">1</button>
+                <button class="btn-cinza-claro">2</button>
+                <button class="btn-cinza-claro">3</button>
+                <button class="btn-cinza mais">+</button>
+                <button class="btn-cinza-claro">+/-</button>
+                <button class="btn-cinza-claro">0</button>
+                <button class="btn-cinza-claro">,</button>
+                <button class="igual">=</button>
+            </div>
+        </main>
+    </div>
+    <script src="./scripts.js"></script>
+</body>
+</html>
